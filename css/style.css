@@ -558,6 +558,42 @@ display: flex;
 gap: 15px;
 margin-top: 35px;
 }
+
+.form-group textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 14px 18px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: #fdfdfd;
+    color: #111111;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    resize: vertical;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.form-group textarea:focus {
+    border-color: #e5b842;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(229, 184, 66, 0.15);
+    outline: none;
+}
+
+.form-group textarea::placeholder {
+    color: #999999;
+    font-size: 14px;
+}
+
 .form-actions input[type="submit"],
 .form-actions input[type="reset"] {
 flex: 1;
